@@ -1,0 +1,31 @@
+Start
+
+Set charCount = 0
+Set wordCount = 1
+Set vowelCount = 0
+
+Read character ch
+
+While ch != "."
+    
+    charCount = charCount + 1
+
+    If ch == " "
+        wordCount = wordCount + 1
+    End If
+
+    If ch == "a" OR ch == "e" OR ch == "i" OR ch == "o" OR ch == "u"
+       OR ch == "A" OR ch == "E" OR ch == "I" OR ch == "O" OR ch == "U"
+       
+        vowelCount = vowelCount + 1
+    End If
+
+    Read character ch
+
+End While
+
+Print "Number of characters = ", charCount
+Print "Number of words = ", wordCount
+Print "Number of vowels = ", vowelCount
+
+End
